@@ -1,0 +1,1 @@
+{"compatibility_date":"2026-12-26","d1_databases":[{"binding":"DB","database_id":"6a950ddf-7099-48dc-bac8-93f2966908ce","database_name":"ziarati-ask-big-jaafar","migrations_dir":"migrations"}],"main":"src/index.js","name":"ziarati-ask-big-jaafar-relay-cf","triggers":{"crons":["17 * * * *"]},"workers_dev":true}
